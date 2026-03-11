@@ -1,0 +1,21 @@
+# File Naming Convention Rule
+
+When saving or exporting files, ALWAYS use the following naming convention:
+`filename-YYMMDD-HHhMM`
+
+For example:
+
+- `content_plan-260222-22h03`
+
+Date format: YYMMDD
+Time format: HHhMM
+
+This rule applies to every file exported or saved from now onwards.
+
+# File Type Rules
+
+- Spreadsheets: When exporting sheets or tabular data, ALWAYS use the `.xlsx` extension to reduce the chance of typo errors.
+
+# Agent Resources Rule
+
+- When looking up resources, ALWAYS check both the shared `resources/` directory and the member's private `local-resources/` directory. If a file exists in `local-resources/`, it should be used alongside or in preference to the shared resources.
